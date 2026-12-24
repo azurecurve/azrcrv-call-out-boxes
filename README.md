@@ -39,6 +39,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-call-out-boxes/releases/tag/v2.0.1)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-call-out-boxes/releases/tag/v2.0.0)
 
 * Rebuild plugin on the current azurecurve modular plugin pattern (namespaced includes/ files); no change to the call-out-box/cob shortcode tags, the call-out-box custom post type, or stored settings/template data.
